@@ -34,8 +34,7 @@ export default function Hero() {
           </span>
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-cream/90">
-          Ezani i sabahut është thirrje për ta adhuruar Atë. Nuk po të kërkojmë
-          të jesh i përsosur. Po të ftojmë të bësh hapin e radhës.
+          Ezani i sabahut është thirrje për ta adhuruar Atë.
         </p>
         <div className="mt-6 flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row">
           <a
