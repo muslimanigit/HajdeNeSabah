@@ -7,9 +7,9 @@ const SONTE_STORAGE_KEY = "burrat-e-sabahut-sonte";
 const STORAGE_KEY = "burrat-e-sabahut-sfida";
 
 const tonightSteps = [
-  "Rrobat dhe gjërat për xhami janë gati.",
-  "Alarmi është vendosur dhe telefoni është larg shtratit.",
-  "I kam shkruar një vëllai: ‘A po vijmë bashkë?’",
+  "Përgatiti rrobat dhe gjërat për xhami.",
+  "Vendose alarmin dhe largoje telefonin nga shtrati.",
+  "Shkruaji një vëllai: ‘A po shkojmë bashkë?’",
 ];
 
 const days = [
