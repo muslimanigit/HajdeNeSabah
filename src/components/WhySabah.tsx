@@ -125,8 +125,7 @@ const proofs: Proof[] = [
     closing:
       "Burrat e Sabahut duhet ta rikthejnë këtë frymë: xhamia të mos jetë vendi ku shkojmë vetëm kur na përshtatet, por një pjesë e pandashme e jetës sonë.",
     // [REVIEW] Verify the supplied narration and its context before publication.
-    note:
-      "Mos e interpreto këtë transmetim si leje për t’i quajtur të tjerët hipokritë. Lexoje si përshkrim të asaj që Ibn Mesudi dëshmoi.",
+    note: "Mos e interpreto këtë transmetim si leje për t’i quajtur të tjerët hipokritë. Lexoje si përshkrim të asaj që Ibn Mesudi dëshmoi.",
     sources: [
       { label: "Sahih Muslim, 654a", link: "https://sunnah.com/muslim:654a" },
     ],
